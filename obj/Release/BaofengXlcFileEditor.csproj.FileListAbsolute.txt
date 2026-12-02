@@ -1,0 +1,8 @@
+C:\Users\SCHALLI4\OneDrive - azureford\Documents\C#Programs\Baofeng\bin\Release\BaofengXlcFileEditor.exe
+C:\Users\SCHALLI4\OneDrive - azureford\Documents\C#Programs\Baofeng\bin\Release\BaofengXlcFileEditor.pdb
+C:\Users\SCHALLI4\OneDrive - azureford\Documents\C#Programs\Baofeng\obj\Release\BaofengXlcFileEditor.exe
+C:\Users\SCHALLI4\OneDrive - azureford\Documents\C#Programs\Baofeng\obj\Release\BaofengXlcFileEditor.pdb
+E:\C#Programs\Baofeng\Editor\bin\Release\BaofengXlcFileEditor.exe
+E:\C#Programs\Baofeng\Editor\bin\Release\BaofengXlcFileEditor.pdb
+E:\C#Programs\Baofeng\Editor\obj\Release\BaofengXlcFileEditor.exe
+E:\C#Programs\Baofeng\Editor\obj\Release\BaofengXlcFileEditor.pdb

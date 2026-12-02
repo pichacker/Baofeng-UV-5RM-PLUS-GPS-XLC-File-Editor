@@ -1,0 +1,4 @@
+C:\Users\SCHALLI4\OneDrive - azureford\Documents\C#Programs\Baofeng\bin\Debug\BaofengXlcFileEditor.exe
+C:\Users\SCHALLI4\OneDrive - azureford\Documents\C#Programs\Baofeng\bin\Debug\BaofengXlcFileEditor.pdb
+C:\Users\SCHALLI4\OneDrive - azureford\Documents\C#Programs\Baofeng\obj\Debug\BaofengXlcFileEditor.exe
+C:\Users\SCHALLI4\OneDrive - azureford\Documents\C#Programs\Baofeng\obj\Debug\BaofengXlcFileEditor.pdb
