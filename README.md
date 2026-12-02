@@ -1,0 +1,1 @@
+This file can be used to edit the .xlc files created by the Baofeng CPS program. By editing these files the radio transmit range can be unlocked. See YouTube https://youtu.be/R3QSTgH_q2c?si=1XZbOVTP-XC7D4de
